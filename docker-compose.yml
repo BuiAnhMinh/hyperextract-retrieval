@@ -1,0 +1,8 @@
+name: hyperextract-retrieval
+
+services:
+  retrieval-api:
+    build: .
+    env_file: [.env]
+    ports:
+      - "18080:8000"

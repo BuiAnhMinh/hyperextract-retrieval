@@ -1,0 +1,2318 @@
+{
+  "summary": {
+    "count": 100,
+    "top_k": 10,
+    "mode": "retrieval_key",
+    "beta": 2.0,
+    "precision": 0.099,
+    "recall": 0.99,
+    "f_beta": 0.3535714285714286,
+    "hit_at_1": 0.92,
+    "hit_at_5": 0.98,
+    "hit_at_k": 0.99,
+    "mrr": 0.9486666666666667,
+    "mean_first_hit_rank": 1.1414141414141414
+  },
+  "items": [
+    {
+      "question": "Thời điểm chấm dứt hôn nhân và trách nhiệm gửi bản án, quyết định ly hôn được quy định như thế nào trong Luật Hôn nhân và gia đình 2014 (52/2014/QH13)?",
+      "gold": [
+        "238640:dieu_57"
+      ],
+      "pred": [
+        "238640:dieu_57",
+        "238640:dieu_65",
+        "238640:dieu_3",
+        "238640:dieu_56",
+        "238640:dieu_59",
+        "238640:dieu_63",
+        "238640:dieu_58",
+        "238640:dieu_51",
+        "238640:dieu_60",
+        "238640:dieu_41"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "Theo Luật Hôn nhân và gia đình 2014 (52/2014/QH13), nội dung quan hệ hôn nhân chấm dứt kể từ ngày bản án, quyết định ly hôn của Tòa án có hiệu lực pháp luật thuộc quy định nào?",
+      "gold": [
+        "238640:dieu_57"
+      ],
+      "pred": [
+        "238640:dieu_57",
+        "238640:dieu_3",
+        "238640:dieu_67",
+        "238640:dieu_65",
+        "238640:dieu_41",
+        "238640:dieu_132",
+        "238640:dieu_56",
+        "238640:dieu_39",
+        "238640:dieu_131",
+        "238640:dieu_63"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "Khuyến khích hòa giải ở cơ sở được quy định như thế nào trong Luật Hôn nhân và gia đình 2014 (52/2014/QH13)?",
+      "gold": [
+        "238640:dieu_52"
+      ],
+      "pred": [
+        "238640:dieu_52",
+        "238640:dieu_54",
+        "238640:dieu_120",
+        "238640:dieu_3",
+        "238640:dieu_5",
+        "238640:dieu_55",
+        "238640:dieu_2",
+        "238640:dieu_99",
+        "238640:dieu_56",
+        "238640:dieu_103"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "52/2014/QH13 quy định gì về khuyến khích hòa giải ở cơ sở?",
+      "gold": [
+        "238640:dieu_52"
+      ],
+      "pred": [
+        "238640:dieu_52",
+        "238640:dieu_54",
+        "238640:dieu_120",
+        "238640:dieu_55",
+        "238640:dieu_3",
+        "238640:dieu_99",
+        "238640:dieu_56",
+        "238640:dieu_72",
+        "238640:dieu_4",
+        "238640:dieu_53"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "Ký hợp đồng thuê đất ngắn hạn, nộp tiền thuê đất và khoản tiền đặt cọc đối với trách nhiệm tháo dỡ công trình được quy định như thế nào trong văn bản 38/2026/QĐ-UBND?",
+      "gold": [
+        "696997:dieu_11"
+      ],
+      "pred": [
+        "696997:dieu_11",
+        "696997:dieu_10",
+        "696997:dieu_13",
+        "696997:dieu_6",
+        "696997:dieu_12",
+        "696997:dieu_9",
+        "696997:dieu_16",
+        "696997:dieu_8",
+        "696997:dieu_15",
+        "696997:dieu_7"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "38/2026/QĐ-UBND quy định gì về ký hợp đồng thuê đất ngắn hạn, nộp tiền thuê đất và khoản tiền đặt cọc đối với trách nhiệm tháo dỡ công trình?",
+      "gold": [
+        "696997:dieu_11"
+      ],
+      "pred": [
+        "696997:dieu_11",
+        "696997:dieu_10",
+        "696997:dieu_13",
+        "696997:dieu_6",
+        "696997:dieu_12",
+        "696997:dieu_9",
+        "696997:dieu_16",
+        "696997:dieu_15",
+        "696997:dieu_8",
+        "696997:dieu_7"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "Thuế thành phố Hà Nội được quy định như thế nào trong văn bản 92/KH-UBND?",
+      "gold": [
+        "697165:dieu_11"
+      ],
+      "pred": [
+        "697165:dieu_11",
+        "697165:dieu_4",
+        "697165:dieu_12",
+        "697165:dieu_2",
+        "697165:dieu_7",
+        "697165:dieu_3",
+        "697165:dieu_6",
+        "697165:preamble",
+        "697165:dieu_9",
+        "697165:dieu_8"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "92/KH-UBND quy định gì về thuế thành phố Hà Nội?",
+      "gold": [
+        "697165:dieu_11"
+      ],
+      "pred": [
+        "697165:dieu_11",
+        "697165:dieu_4",
+        "697165:dieu_12",
+        "697165:preamble",
+        "697165:dieu_2",
+        "697165:dieu_1",
+        "697165:dieu_3",
+        "697165:dieu_8",
+        "697165:dieu_9",
+        "697165:dieu_6"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "Thuận tình ly hôn được quy định như thế nào trong Luật Hôn nhân và gia đình 2014 (52/2014/QH13)?",
+      "gold": [
+        "238640:dieu_55"
+      ],
+      "pred": [
+        "238640:dieu_55",
+        "238640:dieu_56",
+        "238640:dieu_3",
+        "238640:dieu_62",
+        "238640:dieu_52",
+        "238640:dieu_51",
+        "238640:dieu_53",
+        "238640:dieu_59",
+        "238640:dieu_57",
+        "238640:dieu_63"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "52/2014/QH13 quy định gì về thuận tình ly hôn?",
+      "gold": [
+        "238640:dieu_55"
+      ],
+      "pred": [
+        "238640:dieu_55",
+        "238640:dieu_56",
+        "238640:dieu_53",
+        "238640:dieu_52",
+        "238640:dieu_51",
+        "238640:dieu_62",
+        "238640:dieu_57",
+        "238640:dieu_59",
+        "238640:dieu_3",
+        "238640:dieu_54"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "Sở Khoa học và Công nghệ được quy định như thế nào trong văn bản 93/KH-UBND?",
+      "gold": [
+        "697166:dieu_7"
+      ],
+      "pred": [
+        "697112:dieu_2",
+        "697162:dieu_9",
+        "697162:dieu_5",
+        "697076:dieu_17",
+        "697112:dieu_4",
+        "697166:dieu_7",
+        "697112:dieu_1",
+        "697112:chuong_pl_2",
+        "697135:dieu_1",
+        "697050:dieu_2"
+      ],
+      "first_hit_rank": 6,
+      "reciprocal_rank": 0.16666666666666666,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "93/KH-UBND quy định gì về sở Khoa học và Công nghệ?",
+      "gold": [
+        "697166:dieu_7"
+      ],
+      "pred": [
+        "697112:dieu_2",
+        "697166:dieu_7",
+        "697162:dieu_9",
+        "697162:dieu_5",
+        "697112:dieu_1",
+        "697112:dieu_4",
+        "697076:dieu_17",
+        "697112:chuong_pl_2",
+        "697112:table_29",
+        "697112:preamble"
+      ],
+      "first_hit_rank": 2,
+      "reciprocal_rank": 0.5,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "Tổ chức thực hiện được quy định như thế nào trong Quyết định 30/2026/QĐ-UBND về Quy định quản lý mạng cáp viễn thông trên địa bàn tỉnh Ninh Bình?",
+      "gold": [
+        "697294:dieu_3"
+      ],
+      "pred": [
+        "697294:dieu_3",
+        "697294:preamble",
+        "697294:dieu_2",
+        "697294:dieu_19",
+        "697294:dieu_20",
+        "697294:dieu_28",
+        "697294:dieu_1",
+        "697294:dieu_26",
+        "697294:dieu_25",
+        "697294:dieu_23"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "30/2026/QĐ-UBND quy định gì về tổ chức thực hiện?",
+      "gold": [
+        "697294:dieu_3"
+      ],
+      "pred": [
+        "697294:dieu_3",
+        "697166:preamble",
+        "697294:dieu_13",
+        "697294:dieu_26",
+        "697294:dieu_20",
+        "697294:dieu_22",
+        "697294:dieu_19",
+        "697294:dieu_25",
+        "697294:dieu_29",
+        "697294:dieu_28"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "Quyền, nghĩa vụ của cha nuôi, mẹ nuôi và con nuôi được quy định như thế nào trong Luật Hôn nhân và gia đình 2014 (52/2014/QH13)?",
+      "gold": [
+        "238640:dieu_78"
+      ],
+      "pred": [
+        "238640:dieu_78",
+        "238640:dieu_68",
+        "238640:dieu_83",
+        "238640:dieu_82",
+        "238640:dieu_84",
+        "238640:dieu_71",
+        "238640:dieu_81",
+        "238640:dieu_69",
+        "238640:dieu_70",
+        "238640:dieu_87"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "Theo Luật Hôn nhân và gia đình 2014 (52/2014/QH13), nội dung quyền, nghĩa vụ của cha đẻ, mẹ đẻ và con đã làm con nuôi của người khác được thực hiện theo quy định của Luật nuôi con nuôi thuộc quy định nào?",
+      "gold": [
+        "238640:dieu_78"
+      ],
+      "pred": [
+        "238640:dieu_78",
+        "238640:dieu_68",
+        "238640:dieu_83",
+        "238640:dieu_71",
+        "238640:dieu_82",
+        "238640:dieu_87",
+        "238640:dieu_84",
+        "238640:dieu_81",
+        "238640:dieu_69",
+        "238640:dieu_5"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "Đăng nhập vào Hệ thống thông tin giải quyết thủ tục hành chính được quy định như thế nào trong văn bản 01/2026/QĐ-CTUBND?",
+      "gold": [
+        "697076:dieu_9"
+      ],
+      "pred": [
+        "697076:dieu_9",
+        "697076:dieu_25",
+        "697076:dieu_7",
+        "697076:dieu_11",
+        "697076:dieu_6",
+        "697076:preamble",
+        "697076:dieu_12",
+        "697076:dieu_16",
+        "697076:dieu_4",
+        "697076:dieu_5"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "01/2026/QĐ-CTUBND quy định gì về đăng nhập vào Hệ thống thông tin giải quyết thủ tục hành chính?",
+      "gold": [
+        "697076:dieu_9"
+      ],
+      "pred": [
+        "697076:dieu_9",
+        "697076:dieu_25",
+        "697076:dieu_7",
+        "697076:dieu_5",
+        "697076:preamble",
+        "697076:dieu_16",
+        "697076:dieu_6",
+        "697076:dieu_4",
+        "697076:dieu_3",
+        "697076:dieu_11"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "Công an Thành phố được quy định như thế nào trong văn bản 93/KH-UBND?",
+      "gold": [
+        "697166:dieu_3"
+      ],
+      "pred": [
+        "697166:dieu_3",
+        "697166:dieu_10",
+        "697166:dieu_2",
+        "697166:dieu_12",
+        "697166:dieu_9",
+        "697166:dieu_8",
+        "697166:preamble",
+        "697166:dieu_11",
+        "697166:dieu_5",
+        "697166:dieu_6"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "93/KH-UBND quy định gì về công an Thành phố?",
+      "gold": [
+        "697166:dieu_3"
+      ],
+      "pred": [
+        "697166:dieu_3",
+        "697166:dieu_10",
+        "697166:dieu_12",
+        "697166:dieu_9",
+        "697166:dieu_2",
+        "697166:dieu_8",
+        "697166:preamble",
+        "697166:dieu_4",
+        "697166:dieu_11",
+        "697166:dieu_6"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "Thẩm quyền giải quyết các vụ việc hôn nhân và gia đình có yếu tố nước ngoài được quy định như thế nào trong Luật Hôn nhân và gia đình 2014 (52/2014/QH13)?",
+      "gold": [
+        "238640:dieu_123"
+      ],
+      "pred": [
+        "238640:dieu_123",
+        "238640:dieu_128",
+        "238640:dieu_121",
+        "238640:dieu_122",
+        "238640:dieu_127",
+        "238640:dieu_126",
+        "238640:dieu_130",
+        "238640:dieu_3",
+        "238640:dieu_125",
+        "238640:dieu_129"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "52/2014/QH13 quy định gì về thẩm quyền giải quyết các vụ việc hôn nhân và gia đình có yếu tố nước ngoài?",
+      "gold": [
+        "238640:dieu_123"
+      ],
+      "pred": [
+        "238640:dieu_123",
+        "238640:dieu_122",
+        "238640:dieu_128",
+        "238640:dieu_121",
+        "238640:dieu_126",
+        "238640:dieu_127",
+        "238640:dieu_125",
+        "238640:dieu_130",
+        "238640:dieu_129",
+        "238640:dieu_3"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "Nguyên tắc quản lý vận hành, sử dụng Hệ thống thông tin giải quyết thủ tục hành chính được quy định như thế nào trong văn bản 01/2026/QĐ-CTUBND?",
+      "gold": [
+        "697076:dieu_4"
+      ],
+      "pred": [
+        "697076:dieu_4",
+        "697076:dieu_25",
+        "697076:preamble",
+        "697076:dieu_6",
+        "697076:dieu_5",
+        "697076:dieu_14",
+        "697076:dieu_3",
+        "697076:dieu_16",
+        "697076:dieu_7",
+        "697076:dieu_1"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "01/2026/QĐ-CTUBND quy định gì về nguyên tắc quản lý vận hành, sử dụng Hệ thống thông tin giải quyết thủ tục hành chính?",
+      "gold": [
+        "697076:dieu_4"
+      ],
+      "pred": [
+        "697076:dieu_4",
+        "697076:dieu_25",
+        "697076:dieu_5",
+        "697076:dieu_6",
+        "697076:preamble",
+        "697076:dieu_14",
+        "697076:dieu_7",
+        "697076:dieu_3",
+        "697076:dieu_16",
+        "697076:dieu_1"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "Đối tượng áp dụng được quy định như thế nào trong Luật Đầu tư 2025 (143/2025/QH15)?",
+      "gold": [
+        "681550:dieu_2"
+      ],
+      "pred": [
+        "681550:dieu_2",
+        "681550:dieu_4",
+        "681550:dieu_50",
+        "681550:dieu_14",
+        "681550:dieu_17",
+        "681550:dieu_51",
+        "681550:dieu_52",
+        "681550:dieu_8",
+        "681550:dieu_7",
+        "681550:dieu_24"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "Theo Luật Đầu tư 2025 (143/2025/QH15), nội dung luật này áp dụng đối với nhà đầu tư và cơ quan, tổ chức, cá nhân liên quan đến hoạt động đầu tư kinh doanh thuộc quy định nào?",
+      "gold": [
+        "681550:dieu_2"
+      ],
+      "pred": [
+        "681550:dieu_2",
+        "681550:dieu_4",
+        "681550:dieu_5",
+        "681550:dieu_3",
+        "681550:dieu_7",
+        "681550:dieu_1",
+        "681550:dieu_20",
+        "681550:dieu_50",
+        "681550:dieu_8",
+        "681550:dieu_24"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "Hiệu lực thi hành được quy định như thế nào trong văn bản 06/2026/TT-VKSTC?",
+      "gold": [
+        "696992:dieu_11"
+      ],
+      "pred": [
+        "696992:dieu_11",
+        "697270:dieu_29",
+        "681550:dieu_51",
+        "698267:dieu_11",
+        "697294:dieu_2",
+        "697076:dieu_2",
+        "696992:dieu_12",
+        "696992:dieu_10",
+        "697115:dieu_3",
+        "697270:preamble"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "Theo văn bản 06/2026/TT-VKSTC, nội dung trường hợp các văn bản dẫn chiếu tại Thông tư này được sửa đổi, bổ sung hoặc thay thế thì thực hiện theo các văn bản mới đó thuộc quy định nào?",
+      "gold": [
+        "696992:dieu_11"
+      ],
+      "pred": [
+        "696992:dieu_11",
+        "696992:dieu_12",
+        "696992:dieu_2",
+        "696992:dieu_3",
+        "696992:dieu_1",
+        "696992:dieu_4",
+        "696992:dieu_9",
+        "696992:dieu_8",
+        "696992:dieu_10",
+        "696992:dieu_5"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "Tăng cường công tác tuyên truyền, phổ biến các chủ trương, chính sách của Đảng và Nhà nước về khuyến học, khuyến tài, xây dựng xã hội học tập được quy định như thế nào trong văn bản 123/KH-UBND?",
+      "gold": [
+        "697940:dieu_2"
+      ],
+      "pred": [
+        "697940:dieu_2",
+        "697940:dieu_1",
+        "697940:dieu_4",
+        "697940:dieu_3",
+        "697940:dieu_7",
+        "697940:dieu_5",
+        "697940:dieu_6",
+        "697940:preamble",
+        "697940:dieu_9",
+        "697942:dieu_4"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "Kiểm tra, giám sát, đánh giá đầu tư được quy định như thế nào trong Luật Đầu tư 2025 (143/2025/QH15)?",
+      "gold": [
+        "681550:dieu_45"
+      ],
+      "pred": [
+        "681550:dieu_45",
+        "681550:dieu_44",
+        "681550:dieu_50",
+        "681550:dieu_32",
+        "681550:dieu_4",
+        "681550:dieu_51",
+        "681550:dieu_47",
+        "681550:dieu_49",
+        "681550:dieu_5",
+        "681550:dieu_7"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "143/2025/QH15 quy định gì về kiểm tra, giám sát, đánh giá đầu tư?",
+      "gold": [
+        "681550:dieu_45"
+      ],
+      "pred": [
+        "681550:dieu_45",
+        "681550:dieu_44",
+        "681550:dieu_32",
+        "681550:dieu_47",
+        "681550:dieu_49",
+        "681550:table_650",
+        "681550:dieu_7",
+        "681550:dieu_50",
+        "681550:dieu_33",
+        "681550:dieu_1"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "Trách nhiệm của Bộ Tư pháp trong quản lý hoạt động tư vấn pháp luật được quy định như thế nào trong văn bản 1314/VBHN-BTP?",
+      "gold": [
+        "697270:dieu_24"
+      ],
+      "pred": [
+        "697270:dieu_24",
+        "697270:dieu_2",
+        "697270:dieu_26",
+        "697270:dieu_25",
+        "697270:dieu_27",
+        "697270:dieu_8",
+        "697270:dieu_23",
+        "697270:dieu_29",
+        "697270:dieu_13",
+        "697270:preamble"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "1314/VBHN-BTP quy định gì về trách nhiệm của Bộ Tư pháp trong quản lý hoạt động tư vấn pháp luật?",
+      "gold": [
+        "697270:dieu_24"
+      ],
+      "pred": [
+        "697270:dieu_24",
+        "697270:dieu_2",
+        "697270:dieu_26",
+        "697270:dieu_25",
+        "697270:dieu_27",
+        "697270:dieu_23",
+        "697270:dieu_13",
+        "697270:dieu_8",
+        "697270:dieu_1",
+        "697270:dieu_28"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "Tiếp tục củng cố vững chắc và nâng cao chất lượng phổ cập giáo dục, xóa mù chữ được quy định như thế nào trong văn bản 122/KH-UBND?",
+      "gold": [
+        "697942:dieu_2"
+      ],
+      "pred": [
+        "697942:dieu_2",
+        "697942:dieu_1",
+        "697942:dieu_4",
+        "697942:dieu_5",
+        "697942:dieu_3",
+        "697942:preamble",
+        "697942:dieu_6",
+        "697940:preamble",
+        "697940:dieu_2",
+        "701281:dieu_13"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "122/KH-UBND quy định gì về tiếp tục củng cố vững chắc và nâng cao chất lượng phổ cập giáo dục, xóa mù chữ?",
+      "gold": [
+        "697942:dieu_2"
+      ],
+      "pred": [
+        "697942:dieu_2",
+        "697942:dieu_5",
+        "697942:dieu_1",
+        "697942:dieu_4",
+        "697942:dieu_3",
+        "697942:preamble",
+        "697942:dieu_6",
+        "697940:dieu_2",
+        "697940:preamble",
+        "697940:dieu_4"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "Tài sản riêng của vợ, chồng được quy định như thế nào trong Luật Hôn nhân và gia đình 2014 (52/2014/QH13)?",
+      "gold": [
+        "238640:dieu_43"
+      ],
+      "pred": [
+        "238640:dieu_43",
+        "238640:dieu_45",
+        "238640:dieu_44",
+        "238640:dieu_46",
+        "238640:dieu_33",
+        "238640:dieu_41",
+        "238640:dieu_59",
+        "238640:dieu_37",
+        "238640:dieu_48",
+        "238640:dieu_30"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "52/2014/QH13 quy định gì về tài sản riêng của vợ, chồng?",
+      "gold": [
+        "238640:dieu_43"
+      ],
+      "pred": [
+        "238640:dieu_43",
+        "238640:dieu_45",
+        "238640:dieu_44",
+        "238640:dieu_46",
+        "238640:dieu_33",
+        "238640:dieu_59",
+        "238640:dieu_37",
+        "238640:dieu_41",
+        "238640:dieu_48",
+        "238640:dieu_31"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "Quy trình quy định chung được quy định như thế nào trong văn bản 438/QĐ-BTC?",
+      "gold": [
+        "698258:dieu_10"
+      ],
+      "pred": [
+        "698258:dieu_10",
+        "698258:dieu_14",
+        "698258:dieu_13",
+        "698258:dieu_12",
+        "698258:dieu_22",
+        "698258:dieu_15",
+        "698258:dieu_19",
+        "698258:dieu_17",
+        "698258:dieu_11",
+        "698258:dieu_3"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "438/QĐ-BTC quy định gì về quy trình quy định chung?",
+      "gold": [
+        "698258:dieu_10"
+      ],
+      "pred": [
+        "698258:dieu_10",
+        "698258:dieu_14",
+        "698258:dieu_12",
+        "698258:dieu_13",
+        "698258:dieu_22",
+        "698258:dieu_19",
+        "698258:dieu_11",
+        "698258:dieu_3",
+        "698258:dieu_17",
+        "698258:dieu_15"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "Quyền, nghĩa vụ của cô, dì, chú, cậu, bác ruột và cháu ruột được quy định như thế nào trong Luật Hôn nhân và gia đình 2014 (52/2014/QH13)?",
+      "gold": [
+        "238640:dieu_106"
+      ],
+      "pred": [
+        "238640:dieu_106",
+        "238640:dieu_114",
+        "238640:dieu_3",
+        "238640:dieu_104",
+        "238640:dieu_107",
+        "238640:dieu_79",
+        "238640:dieu_80",
+        "238640:dieu_105",
+        "238640:dieu_103",
+        "238640:dieu_113"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "52/2014/QH13 quy định gì về quyền, nghĩa vụ của cô, dì, chú, cậu, bác ruột và cháu ruột?",
+      "gold": [
+        "238640:dieu_106"
+      ],
+      "pred": [
+        "238640:dieu_106",
+        "238640:dieu_114",
+        "238640:dieu_104",
+        "238640:dieu_79",
+        "238640:dieu_107",
+        "238640:dieu_3",
+        "238640:dieu_80",
+        "238640:dieu_113",
+        "238640:dieu_105",
+        "238640:dieu_82"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "Thành đoàn Hà Nội được quy định như thế nào trong văn bản 92/KH-UBND?",
+      "gold": [
+        "697165:dieu_12"
+      ],
+      "pred": [
+        "697165:dieu_12",
+        "697165:dieu_4",
+        "697165:dieu_9",
+        "697165:dieu_6",
+        "697165:dieu_2",
+        "697165:dieu_1",
+        "697165:preamble",
+        "697165:dieu_3",
+        "697165:dieu_8",
+        "697165:dieu_7"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "92/KH-UBND quy định gì về thành đoàn Hà Nội?",
+      "gold": [
+        "697165:dieu_12"
+      ],
+      "pred": [
+        "697165:dieu_12",
+        "697165:dieu_9",
+        "697165:preamble",
+        "697165:dieu_6",
+        "697165:dieu_4",
+        "697165:dieu_1",
+        "697165:dieu_11",
+        "697165:dieu_2",
+        "697165:dieu_3",
+        "697165:dieu_8"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "Người có quyền yêu cầu xác định cha, mẹ, con được quy định như thế nào trong Luật Hôn nhân và gia đình 2014 (52/2014/QH13)?",
+      "gold": [
+        "238640:dieu_102"
+      ],
+      "pred": [
+        "238640:dieu_102",
+        "238640:dieu_88",
+        "238640:dieu_92",
+        "238640:dieu_101",
+        "238640:dieu_89",
+        "238640:dieu_93",
+        "238640:dieu_94",
+        "238640:dieu_128",
+        "238640:dieu_86",
+        "238640:dieu_90"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "52/2014/QH13 quy định gì về người có quyền yêu cầu xác định cha, mẹ, con?",
+      "gold": [
+        "238640:dieu_102"
+      ],
+      "pred": [
+        "238640:dieu_102",
+        "238640:dieu_92",
+        "238640:dieu_101",
+        "238640:dieu_88",
+        "238640:dieu_89",
+        "238640:dieu_93",
+        "238640:dieu_86",
+        "238640:dieu_128",
+        "238640:dieu_94",
+        "238640:dieu_90"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "Giải quyết tranh chấp trong hoạt động đầu tư kinh doanh được quy định như thế nào trong Luật Đầu tư 2025 (143/2025/QH15)?",
+      "gold": [
+        "681550:dieu_13"
+      ],
+      "pred": [
+        "681550:dieu_13",
+        "681550:dieu_5",
+        "681550:dieu_12",
+        "681550:dieu_50",
+        "681550:dieu_4",
+        "681550:dieu_22",
+        "681550:dieu_44",
+        "681550:dieu_3",
+        "681550:dieu_1",
+        "681550:dieu_52"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "143/2025/QH15 quy định gì về giải quyết tranh chấp trong hoạt động đầu tư kinh doanh?",
+      "gold": [
+        "681550:dieu_13"
+      ],
+      "pred": [
+        "681550:dieu_13",
+        "681550:dieu_5",
+        "681550:dieu_12",
+        "681550:dieu_22",
+        "681550:dieu_50",
+        "681550:dieu_1",
+        "681550:dieu_44",
+        "681550:table_650",
+        "681550:dieu_3",
+        "681550:dieu_10"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "Bảo đảm thực hiện dự án đầu tư được quy định như thế nào trong Luật Đầu tư 2025 (143/2025/QH15)?",
+      "gold": [
+        "681550:dieu_30"
+      ],
+      "pred": [
+        "681550:dieu_30",
+        "681550:dieu_10",
+        "681550:dieu_29",
+        "681550:dieu_12",
+        "681550:dieu_31",
+        "681550:dieu_4",
+        "681550:dieu_32",
+        "681550:dieu_35",
+        "681550:dieu_36",
+        "681550:dieu_50"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "143/2025/QH15 quy định gì về bảo đảm thực hiện dự án đầu tư?",
+      "gold": [
+        "681550:dieu_30"
+      ],
+      "pred": [
+        "681550:dieu_30",
+        "681550:dieu_10",
+        "681550:dieu_29",
+        "681550:dieu_35",
+        "681550:dieu_31",
+        "681550:dieu_12",
+        "681550:dieu_24",
+        "681550:dieu_52",
+        "681550:dieu_25",
+        "681550:dieu_32"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "Thời hạn giữ chức vụ được quy định như thế nào trong văn bản 439/QĐ-BTC?",
+      "gold": [
+        "698259:dieu_12"
+      ],
+      "pred": [
+        "698259:dieu_12",
+        "698259:dieu_15",
+        "698259:dieu_18",
+        "698259:dieu_17",
+        "698259:dieu_13",
+        "698259:dieu_14",
+        "698259:dieu_5",
+        "698259:dieu_23",
+        "698259:dieu_2",
+        "698259:dieu_20"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "439/QĐ-BTC quy định gì về thời hạn giữ chức vụ?",
+      "gold": [
+        "698259:dieu_12"
+      ],
+      "pred": [
+        "698259:dieu_12",
+        "698259:dieu_15",
+        "698259:dieu_17",
+        "698259:dieu_18",
+        "698259:dieu_14",
+        "698259:dieu_2",
+        "698259:dieu_5",
+        "698259:dieu_13",
+        "698259:dieu_23",
+        "698259:dieu_20"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "Giao nhà, đất cho tổ chức có chức năng quản lý, kinh doanh nhà địa phương được quy định như thế nào trong văn bản 402/QĐ-UBND?",
+      "gold": [
+        "697226:dieu_5"
+      ],
+      "pred": [
+        "697226:dieu_5",
+        "697226:dieu_4",
+        "697226:dieu_3",
+        "697226:table_20",
+        "697226:dieu_7",
+        "697226:dieu_6",
+        "696997:dieu_3",
+        "696997:dieu_15",
+        "696997:dieu_5",
+        "696997:preamble"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "402/QĐ-UBND quy định gì về giao nhà, đất cho tổ chức có chức năng quản lý, kinh doanh nhà địa phương?",
+      "gold": [
+        "697226:dieu_5"
+      ],
+      "pred": [
+        "697226:dieu_5",
+        "697226:dieu_4",
+        "697226:dieu_3",
+        "697226:table_20",
+        "697226:dieu_7",
+        "696997:dieu_3",
+        "697226:dieu_6",
+        "696997:dieu_15",
+        "696997:dieu_5",
+        "696997:preamble"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "Quy trình, thủ tục luân chuyển, điều động được quy định như thế nào trong văn bản 439/QĐ-BTC?",
+      "gold": [
+        "698259:dieu_21"
+      ],
+      "pred": [
+        "698259:dieu_21",
+        "698259:dieu_19",
+        "698259:dieu_20",
+        "698259:dieu_2",
+        "698259:dieu_23",
+        "698259:dieu_24",
+        "698259:dieu_26",
+        "698259:dieu_22",
+        "698259:dieu_37",
+        "698259:dieu_25"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "439/QĐ-BTC quy định gì về quy trình, thủ tục luân chuyển, điều động?",
+      "gold": [
+        "698259:dieu_21"
+      ],
+      "pred": [
+        "698259:dieu_21",
+        "698259:dieu_19",
+        "698259:dieu_2",
+        "698259:dieu_20",
+        "698259:dieu_24",
+        "698259:dieu_23",
+        "698259:dieu_22",
+        "698259:dieu_37",
+        "698259:dieu_26",
+        "698259:dieu_25"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "Nhiệm vụ và giải pháp chung được quy định như thế nào trong văn bản 81/KH-UBND?",
+      "gold": [
+        "697050:dieu_1"
+      ],
+      "pred": [
+        "697050:dieu_2",
+        "697050:dieu_1",
+        "697050:preamble",
+        "697162:dieu_9",
+        "697364:dieu_2",
+        "697044:dieu_15",
+        "697166:dieu_2",
+        "697166:dieu_10",
+        "697166:dieu_4",
+        "697044:dieu_14"
+      ],
+      "first_hit_rank": 2,
+      "reciprocal_rank": 0.5,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "81/KH-UBND quy định gì về nhiệm vụ và giải pháp chung?",
+      "gold": [
+        "697050:dieu_1"
+      ],
+      "pred": [
+        "697050:dieu_2",
+        "697050:dieu_1",
+        "697050:preamble",
+        "697162:dieu_9",
+        "697364:dieu_2",
+        "697044:dieu_15",
+        "697202:dieu_4",
+        "697166:dieu_2",
+        "697162:dieu_5",
+        "697166:dieu_4"
+      ],
+      "first_hit_rank": 2,
+      "reciprocal_rank": 0.5,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "Quyền, nghĩa vụ của cha mẹ và con sau khi ly hôn được quy định như thế nào trong Luật Hôn nhân và gia đình 2014 (52/2014/QH13)?",
+      "gold": [
+        "238640:dieu_58"
+      ],
+      "pred": [
+        "238640:dieu_58",
+        "238640:dieu_82",
+        "238640:dieu_83",
+        "238640:dieu_81",
+        "238640:dieu_84",
+        "238640:dieu_12",
+        "238640:dieu_78",
+        "238640:dieu_87",
+        "238640:dieu_70",
+        "238640:dieu_15"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "Theo Luật Hôn nhân và gia đình 2014 (52/2014/QH13), nội dung việc trông nom, chăm sóc, nuôi dưỡng, giáo dục con sau khi ly hôn được áp dụng theo quy định tại các điều 81, 82, 83 và 84 của Luật này thuộc quy định nào?",
+      "gold": [
+        "238640:dieu_58"
+      ],
+      "pred": [
+        "238640:dieu_81",
+        "238640:dieu_58",
+        "238640:dieu_84",
+        "238640:dieu_82",
+        "238640:dieu_83",
+        "238640:dieu_87",
+        "238640:dieu_71",
+        "238640:dieu_70",
+        "238640:dieu_55",
+        "238640:dieu_69"
+      ],
+      "first_hit_rank": 2,
+      "reciprocal_rank": 0.5,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "Triển khai hạ ngầm cáp viễn thông hiện có được quy định như thế nào trong Quyết định 30/2026/QĐ-UBND về Quy định quản lý mạng cáp viễn thông trên địa bàn tỉnh Ninh Bình?",
+      "gold": [
+        "697294:dieu_16"
+      ],
+      "pred": [
+        "697294:dieu_16",
+        "697294:dieu_3",
+        "697294:dieu_4",
+        "697294:dieu_28",
+        "697294:dieu_20",
+        "697294:preamble",
+        "697294:dieu_6",
+        "697294:dieu_15",
+        "697294:dieu_19",
+        "697294:dieu_2"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "30/2026/QĐ-UBND quy định gì về triển khai hạ ngầm cáp viễn thông hiện có?",
+      "gold": [
+        "697294:dieu_16"
+      ],
+      "pred": [
+        "697294:dieu_16",
+        "697294:dieu_3",
+        "697294:dieu_4",
+        "697294:dieu_6",
+        "697294:dieu_28",
+        "697294:dieu_15",
+        "697294:dieu_20",
+        "697294:dieu_19",
+        "697294:dieu_25",
+        "697294:dieu_11"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "Bố trí công tác đối với công chức, viên chức sau khi cho thôi giữ chức vụ, từ chức, miễn nhiệm được quy định như thế nào trong văn bản 439/QĐ-BTC?",
+      "gold": [
+        "698259:dieu_31"
+      ],
+      "pred": [
+        "698259:dieu_31",
+        "698259:dieu_26",
+        "698259:dieu_2",
+        "698259:preamble",
+        "698259:dieu_14",
+        "698259:dieu_27",
+        "698259:dieu_20",
+        "698259:dieu_37",
+        "698259:dieu_30",
+        "698259:dieu_19"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "439/QĐ-BTC quy định gì về bố trí công tác đối với công chức, viên chức sau khi cho thôi giữ chức vụ, từ chức, miễn nhiệm?",
+      "gold": [
+        "698259:dieu_31"
+      ],
+      "pred": [
+        "698259:dieu_31",
+        "698259:dieu_26",
+        "698259:dieu_2",
+        "698259:preamble",
+        "698259:dieu_14",
+        "698259:dieu_37",
+        "698259:dieu_20",
+        "698259:dieu_27",
+        "698259:dieu_19",
+        "698259:dieu_6"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "Sửa đổi, bổ sung nội dung của thỏa thuận về chế độ tài sản của vợ chồng được quy định như thế nào trong Luật Hôn nhân và gia đình 2014 (52/2014/QH13)?",
+      "gold": [
+        "238640:dieu_49"
+      ],
+      "pred": [
+        "238640:dieu_49",
+        "238640:dieu_48",
+        "238640:dieu_28",
+        "238640:dieu_47",
+        "238640:dieu_50",
+        "238640:dieu_29",
+        "238640:dieu_40",
+        "238640:dieu_37",
+        "238640:dieu_41",
+        "238640:dieu_130"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "Theo Luật Hôn nhân và gia đình 2014 (52/2014/QH13), nội dung hình thức sửa đổi, bổ sung nội dung của thỏa thuận về chế độ tài sản theo thỏa thuận được áp dụng theo quy định tại Điều 47 của Luật này thuộc quy định nào?",
+      "gold": [
+        "238640:dieu_49"
+      ],
+      "pred": [
+        "238640:dieu_49",
+        "238640:dieu_48",
+        "238640:dieu_28",
+        "238640:dieu_47",
+        "238640:dieu_50",
+        "238640:dieu_46",
+        "238640:dieu_41",
+        "238640:dieu_40",
+        "238640:dieu_59",
+        "238640:dieu_37"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "Nghĩa vụ và quyền của cha mẹ được quy định như thế nào trong Luật Hôn nhân và gia đình 2014 (52/2014/QH13)?",
+      "gold": [
+        "238640:dieu_69"
+      ],
+      "pred": [
+        "238640:dieu_69",
+        "238640:dieu_68",
+        "238640:dieu_70",
+        "238640:dieu_78",
+        "238640:dieu_72",
+        "238640:dieu_80",
+        "238640:dieu_58",
+        "238640:dieu_71",
+        "238640:dieu_83",
+        "238640:dieu_82"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "52/2014/QH13 quy định gì về nghĩa vụ và quyền của cha mẹ?",
+      "gold": [
+        "238640:dieu_69"
+      ],
+      "pred": [
+        "238640:dieu_69",
+        "238640:dieu_72",
+        "238640:dieu_70",
+        "238640:dieu_68",
+        "238640:dieu_78",
+        "238640:dieu_82",
+        "238640:dieu_80",
+        "238640:dieu_83",
+        "238640:dieu_71",
+        "238640:dieu_87"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "Tổ chức hội nghị và tổ chức lấy phiếu giới thiệu quy hoạch được quy định như thế nào trong văn bản 438/QĐ-BTC?",
+      "gold": [
+        "698258:dieu_11"
+      ],
+      "pred": [
+        "698258:dieu_11",
+        "698258:dieu_13",
+        "698258:dieu_12",
+        "698258:dieu_22",
+        "698258:dieu_19",
+        "698259:dieu_7",
+        "698258:dieu_14",
+        "698258:dieu_17",
+        "698258:dieu_21",
+        "698258:dieu_3"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "438/QĐ-BTC quy định gì về tổ chức hội nghị và tổ chức lấy phiếu giới thiệu quy hoạch?",
+      "gold": [
+        "698258:dieu_11"
+      ],
+      "pred": [
+        "698258:dieu_11",
+        "698258:dieu_12",
+        "698258:dieu_13",
+        "698258:dieu_22",
+        "698258:dieu_19",
+        "698258:dieu_17",
+        "698258:dieu_14",
+        "698259:dieu_7",
+        "698258:dieu_21",
+        "698258:dieu_3"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "Công bố tải trọng, khổ giới hạn đường bộ trên các tuyến quốc lộ, đường tỉnh thuộc phạm vi tỉnh Thái Nguyên quản lý, với các nội dung như sau được quy định như thế nào trong văn bản 530/QĐ-UBND?",
+      "gold": [
+        "701163:dieu_1"
+      ],
+      "pred": [
+        "701163:dieu_1",
+        "701163:dieu_2",
+        "701163:chuong_pl_2",
+        "701163:preamble",
+        "701163:dieu_3",
+        "701163:table_26",
+        "701163:table_31",
+        "701163:table_35",
+        "697052:chuong_pl_1",
+        "697550:dieu_2"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "Quyền, nghĩa vụ của bên mang thai hộ vì mục đích nhân đạo được quy định như thế nào trong Luật Hôn nhân và gia đình 2014 (52/2014/QH13)?",
+      "gold": [
+        "238640:dieu_97"
+      ],
+      "pred": [
+        "238640:dieu_97",
+        "238640:dieu_96",
+        "238640:dieu_98",
+        "238640:dieu_95",
+        "238640:dieu_94",
+        "238640:dieu_3",
+        "238640:dieu_99",
+        "238640:dieu_93",
+        "238640:dieu_100",
+        "238640:dieu_5"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "52/2014/QH13 quy định gì về quyền, nghĩa vụ của bên mang thai hộ vì mục đích nhân đạo?",
+      "gold": [
+        "238640:dieu_97"
+      ],
+      "pred": [
+        "238640:dieu_97",
+        "238640:dieu_98",
+        "238640:dieu_96",
+        "238640:dieu_95",
+        "238640:dieu_3",
+        "238640:dieu_94",
+        "238640:dieu_99",
+        "238640:dieu_93",
+        "238640:dieu_100",
+        "238640:dieu_5"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "Quy định số lượng Đội dân phòng và số lượng thành viên Đội dân phòng được quy định như thế nào trong văn bản 09/2026/QĐ-UBND?",
+      "gold": [
+        "696993:dieu_1"
+      ],
+      "pred": [
+        "696993:dieu_1",
+        "696993:preamble",
+        "696993:dieu_2",
+        "696993:dieu_3",
+        "697166:dieu_5",
+        "697166:dieu_12",
+        "697166:dieu_10",
+        "697166:preamble",
+        "697166:dieu_9",
+        "698258:dieu_9"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "09/2026/QĐ-UBND quy định gì về quy định số lượng Đội dân phòng và số lượng thành viên Đội dân phòng?",
+      "gold": [
+        "696993:dieu_1"
+      ],
+      "pred": [
+        "696993:dieu_1",
+        "696993:preamble",
+        "696993:dieu_2",
+        "696993:dieu_3",
+        "697166:dieu_12",
+        "697166:dieu_5",
+        "697166:dieu_10",
+        "697166:preamble",
+        "697166:dieu_9",
+        "698258:dieu_9"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "Mức đơn giá thuê đất xây dựng công trình ngầm được quy định như thế nào trong văn bản 16/2026/QĐ-UBND?",
+      "gold": [
+        "697228:dieu_4"
+      ],
+      "pred": [
+        "697228:dieu_4",
+        "697228:dieu_6",
+        "697228:dieu_1",
+        "697228:dieu_5",
+        "697228:preamble",
+        "697228:dieu_2",
+        "697228:dieu_3",
+        "696997:dieu_8",
+        "696997:dieu_11",
+        "696997:dieu_16"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "16/2026/QĐ-UBND quy định gì về mức đơn giá thuê đất xây dựng công trình ngầm?",
+      "gold": [
+        "697228:dieu_4"
+      ],
+      "pred": [
+        "697228:dieu_4",
+        "697228:dieu_6",
+        "697228:dieu_1",
+        "697228:dieu_5",
+        "697228:preamble",
+        "697228:dieu_2",
+        "697228:dieu_3",
+        "696997:dieu_8",
+        "696997:dieu_11",
+        "696997:dieu_16"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "Bảo đảm quyền sở hữu tài sản được quy định như thế nào trong Luật Đầu tư 2025 (143/2025/QH15)?",
+      "gold": [
+        "681550:dieu_9"
+      ],
+      "pred": [
+        "681550:dieu_9",
+        "681550:dieu_5",
+        "681550:dieu_11",
+        "681550:dieu_12",
+        "681550:dieu_10",
+        "681550:dieu_30",
+        "681550:dieu_13",
+        "681550:chuong_pl_3",
+        "681550:dieu_52",
+        "681550:dieu_24"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "Theo Luật Đầu tư 2025 (143/2025/QH15), nội dung tài sản hợp pháp của nhà đầu tư không bị quốc hữu hóa hoặc bị tịch thu bằng biện pháp hành chính thuộc quy định nào?",
+      "gold": [
+        "681550:dieu_9"
+      ],
+      "pred": [
+        "681550:dieu_9",
+        "681550:dieu_5",
+        "681550:dieu_11",
+        "681550:dieu_24",
+        "681550:dieu_3",
+        "681550:dieu_10",
+        "681550:dieu_52",
+        "681550:dieu_23",
+        "681550:dieu_25",
+        "681550:dieu_12"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "Thời gian tính nhiệm kỳ đối với chức danh Kiểm sát viên, Điều tra viên được chuyển đổi được quy định như thế nào trong văn bản 06/2026/TT-VKSTC?",
+      "gold": [
+        "696992:dieu_10"
+      ],
+      "pred": [
+        "696992:dieu_10",
+        "696992:dieu_6",
+        "696992:dieu_7",
+        "696992:dieu_12",
+        "696992:dieu_8",
+        "696992:dieu_9",
+        "696992:dieu_11",
+        "696992:dieu_1",
+        "696992:dieu_4",
+        "696992:dieu_3"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "06/2026/TT-VKSTC quy định gì về thời gian tính nhiệm kỳ đối với chức danh Kiểm sát viên, Điều tra viên được chuyển đổi?",
+      "gold": [
+        "696992:dieu_10"
+      ],
+      "pred": [
+        "696992:dieu_10",
+        "696992:dieu_12",
+        "696992:dieu_6",
+        "696992:dieu_1",
+        "696992:dieu_7",
+        "696992:dieu_4",
+        "696992:dieu_8",
+        "696992:dieu_9",
+        "696992:dieu_3",
+        "696992:dieu_11"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "Tổ chức thực hiện được quy định như thế nào trong văn bản 19/2026/QĐ-UBND?",
+      "gold": [
+        "698267:dieu_13"
+      ],
+      "pred": [
+        "697115:dieu_2",
+        "698267:dieu_13",
+        "697202:preamble",
+        "697115:dieu_4",
+        "697364:dieu_4",
+        "696972:dieu_3",
+        "697166:dieu_2",
+        "697202:dieu_4",
+        "697155:dieu_4",
+        "697076:dieu_27"
+      ],
+      "first_hit_rank": 2,
+      "reciprocal_rank": 0.5,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "19/2026/QĐ-UBND quy định gì về tổ chức thực hiện?",
+      "gold": [
+        "698267:dieu_13"
+      ],
+      "pred": [
+        "698267:dieu_13",
+        "697202:preamble",
+        "697115:dieu_2",
+        "696972:dieu_3",
+        "697202:dieu_4",
+        "697364:dieu_4",
+        "697115:dieu_4",
+        "697202:dieu_1",
+        "697364:dieu_1",
+        "697166:preamble"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "Ban hành kèm theo Quyết định này “Quy chế quy hoạch công chức, viên chức lãnh đạo, quản lý các cấp thuộc Bộ Tài chính” được quy định như thế nào trong văn bản 438/QĐ-BTC?",
+      "gold": [
+        "698258:dieu_1"
+      ],
+      "pred": [
+        "698258:dieu_1",
+        "698258:dieu_3",
+        "698258:dieu_6",
+        "698258:dieu_9",
+        "698258:dieu_7",
+        "698258:dieu_19",
+        "698258:dieu_20",
+        "698258:dieu_5",
+        "698258:dieu_21",
+        "698258:dieu_17"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "438/QĐ-BTC quy định gì về ban hành kèm theo Quyết định này “Quy chế quy hoạch công chức, viên chức lãnh đạo, quản lý các cấp thuộc Bộ Tài chính”?",
+      "gold": [
+        "698258:dieu_1"
+      ],
+      "pred": [
+        "698258:dieu_1",
+        "698258:dieu_3",
+        "698258:dieu_6",
+        "698258:dieu_19",
+        "698258:dieu_20",
+        "698258:dieu_17",
+        "698258:dieu_5",
+        "698258:dieu_21",
+        "698258:dieu_4",
+        "698258:dieu_12"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "Thẩm quyền, trách nhiệm trong việc tạm đình chỉ công tác được quy định như thế nào trong văn bản 439/QĐ-BTC?",
+      "gold": [
+        "698259:dieu_34"
+      ],
+      "pred": [
+        "698259:dieu_34",
+        "698259:dieu_2",
+        "698259:dieu_32",
+        "698259:dieu_33",
+        "698259:dieu_35",
+        "698259:dieu_4",
+        "698259:dieu_37",
+        "698259:preamble",
+        "698259:dieu_24",
+        "698259:dieu_20"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "439/QĐ-BTC quy định gì về thẩm quyền, trách nhiệm trong việc tạm đình chỉ công tác?",
+      "gold": [
+        "698259:dieu_34"
+      ],
+      "pred": [
+        "698259:dieu_34",
+        "698259:dieu_2",
+        "698259:dieu_32",
+        "698259:dieu_33",
+        "698259:dieu_35",
+        "698259:dieu_4",
+        "698259:dieu_37",
+        "698259:dieu_24",
+        "698259:preamble",
+        "698259:dieu_29"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "Quy trình rà soát, bổ sung quy hoạch đối với nguồn nhân sự từ nơi khác được quy định như thế nào trong văn bản 438/QĐ-BTC?",
+      "gold": [
+        "698258:dieu_13"
+      ],
+      "pred": [
+        "698258:dieu_13",
+        "698258:dieu_10",
+        "698258:dieu_12",
+        "698259:dieu_10",
+        "698258:dieu_4",
+        "698258:dieu_8",
+        "698259:dieu_8",
+        "698258:dieu_21",
+        "698258:dieu_17",
+        "698258:dieu_22"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "438/QĐ-BTC quy định gì về quy trình rà soát, bổ sung quy hoạch đối với nguồn nhân sự từ nơi khác?",
+      "gold": [
+        "698258:dieu_13"
+      ],
+      "pred": [
+        "698258:dieu_13",
+        "698258:dieu_10",
+        "698258:dieu_12",
+        "698258:dieu_4",
+        "698259:dieu_10",
+        "698258:dieu_21",
+        "698258:dieu_8",
+        "698258:dieu_22",
+        "698258:dieu_17",
+        "698259:dieu_8"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "Theo văn bản 413/QĐ-UBND, nội dung quy trình số 2. Đăng ký thay đổi biện pháp bảo đảm bằng quyền sử dụng đất, tài sản gắn liền với đất thuộc quy định nào?",
+      "gold": [
+        "697225:dieu_3"
+      ],
+      "pred": [
+        "697225:dieu_3",
+        "697225:dieu_4",
+        "697225:dieu_5",
+        "697225:dieu_2",
+        "697225:dieu_1",
+        "697225:preamble",
+        "697226:dieu_5",
+        "697226:dieu_3",
+        "697226:dieu_4",
+        "697226:dieu_7"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "Người có quyền yêu cầu thực hiện nghĩa vụ cấp dưỡng được quy định như thế nào trong Luật Hôn nhân và gia đình 2014 (52/2014/QH13)?",
+      "gold": [
+        "238640:dieu_119"
+      ],
+      "pred": [
+        "238640:dieu_119",
+        "238640:dieu_107",
+        "238640:dieu_117",
+        "238640:dieu_116",
+        "238640:dieu_114",
+        "238640:dieu_129",
+        "238640:dieu_118",
+        "238640:dieu_108",
+        "238640:dieu_115",
+        "238640:dieu_112"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "52/2014/QH13 quy định gì về người có quyền yêu cầu thực hiện nghĩa vụ cấp dưỡng?",
+      "gold": [
+        "238640:dieu_119"
+      ],
+      "pred": [
+        "238640:dieu_119",
+        "238640:dieu_107",
+        "238640:dieu_114",
+        "238640:dieu_129",
+        "238640:dieu_108",
+        "238640:dieu_118",
+        "238640:dieu_112",
+        "238640:dieu_113",
+        "238640:dieu_117",
+        "238640:dieu_116"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "Theo văn bản 01/2026/QĐ-CTUBND, nội dung quy chế này quy định việc quản lý, vận hành, khai thác Hệ thống thông tin giải quyết thủ tục hành chính tỉnh Đắk Lắk thuộc quy định nào?",
+      "gold": [
+        "697076:dieu_3"
+      ],
+      "pred": [
+        "697076:dieu_3",
+        "697076:dieu_1",
+        "697076:dieu_4",
+        "697076:dieu_15",
+        "697076:dieu_14",
+        "697076:dieu_6",
+        "697076:dieu_16",
+        "697076:dieu_25",
+        "697076:preamble",
+        "697076:dieu_27"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "Tổ chức thực hiện được quy định như thế nào trong văn bản 31/2026/QĐ-UBND?",
+      "gold": [
+        "697279:dieu_9"
+      ],
+      "pred": [
+        "697226:dieu_5",
+        "697155:dieu_4",
+        "697076:dieu_27",
+        "697115:dieu_2",
+        "697076:dieu_16",
+        "697364:dieu_4",
+        "697050:dieu_2",
+        "696972:dieu_3",
+        "697115:dieu_4",
+        "697202:preamble"
+      ],
+      "first_hit_rank": null,
+      "reciprocal_rank": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f_beta": 0.0
+    },
+    {
+      "question": "31/2026/QĐ-UBND quy định gì về tổ chức thực hiện?",
+      "gold": [
+        "697279:dieu_9"
+      ],
+      "pred": [
+        "697050:dieu_2",
+        "696972:dieu_3",
+        "697155:dieu_4",
+        "697166:preamble",
+        "697279:dieu_9",
+        "697226:dieu_5",
+        "697364:dieu_4",
+        "697115:dieu_2",
+        "697076:dieu_27",
+        "697115:dieu_4"
+      ],
+      "first_hit_rank": 5,
+      "reciprocal_rank": 0.2,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "Ngành, nghề cấm đầu tư ra nước ngoài được quy định như thế nào trong Luật Đầu tư 2025 (143/2025/QH15)?",
+      "gold": [
+        "681550:dieu_40"
+      ],
+      "pred": [
+        "681550:dieu_40",
+        "681550:dieu_6",
+        "681550:dieu_8",
+        "681550:dieu_41",
+        "681550:dieu_4",
+        "681550:dieu_3",
+        "681550:dieu_5",
+        "681550:table_650",
+        "681550:dieu_7",
+        "681550:dieu_15"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "143/2025/QH15 quy định gì về ngành, nghề cấm đầu tư ra nước ngoài?",
+      "gold": [
+        "681550:dieu_40"
+      ],
+      "pred": [
+        "681550:dieu_40",
+        "681550:dieu_6",
+        "681550:dieu_41",
+        "681550:dieu_8",
+        "681550:dieu_3",
+        "681550:table_650",
+        "681550:dieu_5",
+        "681550:dieu_43",
+        "681550:dieu_4",
+        "681550:dieu_38"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "Điều khoản chuyển tiếp được quy định như thế nào trong Luật Đầu tư 2025 (143/2025/QH15)?",
+      "gold": [
+        "681550:dieu_52"
+      ],
+      "pred": [
+        "681550:dieu_52",
+        "681550:dieu_50",
+        "681550:dieu_34",
+        "681550:dieu_51",
+        "681550:dieu_12",
+        "681550:dieu_24",
+        "681550:dieu_4",
+        "681550:dieu_49",
+        "681550:dieu_14",
+        "681550:dieu_22"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "143/2025/QH15 quy định gì về điều khoản chuyển tiếp?",
+      "gold": [
+        "681550:dieu_52"
+      ],
+      "pred": [
+        "681550:dieu_52",
+        "681550:dieu_34",
+        "238640:dieu_131",
+        "681550:dieu_50",
+        "681550:dieu_1",
+        "681550:dieu_51",
+        "681550:dieu_49",
+        "681550:dieu_11",
+        "681550:dieu_33",
+        "681550:dieu_24"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "Sở Dân tộc và Tôn giáo được quy định như thế nào trong văn bản 82/KH-UBND?",
+      "gold": [
+        "701281:dieu_9"
+      ],
+      "pred": [
+        "701281:dieu_9",
+        "697044:dieu_9",
+        "701281:dieu_7",
+        "697165:dieu_4",
+        "697942:dieu_5",
+        "697165:dieu_6",
+        "238640:dieu_22",
+        "697365:dieu_6",
+        "697165:dieu_5",
+        "697165:dieu_9"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    },
+    {
+      "question": "82/KH-UBND quy định gì về sở Dân tộc và Tôn giáo?",
+      "gold": [
+        "701281:dieu_9"
+      ],
+      "pred": [
+        "701281:dieu_9",
+        "697044:dieu_9",
+        "697165:dieu_6",
+        "238640:dieu_22",
+        "697165:dieu_5",
+        "701281:dieu_7",
+        "697942:dieu_6",
+        "697165:dieu_1",
+        "697165:dieu_4",
+        "697165:dieu_9"
+      ],
+      "first_hit_rank": 1,
+      "reciprocal_rank": 1.0,
+      "precision": 0.1,
+      "recall": 1.0,
+      "f_beta": 0.35714285714285715
+    }
+  ]
+}
