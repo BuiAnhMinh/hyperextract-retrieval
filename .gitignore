@@ -8,3 +8,5 @@ dist/
 *.egg-info/
 data/index/*
 !data/index/.gitkeep
+data/tantivy/*
+!data/tantivy/.gitkeep

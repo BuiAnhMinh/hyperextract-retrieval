@@ -3,9 +3,9 @@
 VLSP-style hybrid retrieval over the existing HyperExtract Postgres schema.
 
 This repo indexes `LegalDocument` and `LegalDocumentPart` into derived Postgres
-retrieval tables, just like the old VLSP pipeline indexed legal articles into
-`article_chunks` plus BM25 helper tables. Every retrieval result carries a
-durable citation to the exact source `LegalDocumentPart` row.
+retrieval tables plus a Tantivy lexical BM25 index. Postgres remains the source
+of truth for citations and dense vectors; Tantivy handles fast inverted-index
+search for the lexical leg of hybrid retrieval.
 
 ## Database requirements
 
@@ -37,9 +37,11 @@ the retrieval schema.
 - `retrieval_chunk_term_stats`
 - `retrieval_chunk_collection_stats`
 
-That mirrors VLSP’s `article_chunks`, `chunk_stats`, `chunk_term_freq`,
-`chunk_term_stats`, and `chunk_collection_stats`, but adapted to the
-`LegalDocumentPart` hierarchy.
+The `retrieval_chunk_*` BM25 tables mirror VLSP’s `article_chunks`,
+`chunk_stats`, `chunk_term_freq`, `chunk_term_stats`, and
+`chunk_collection_stats`, but adapted to the `LegalDocumentPart` hierarchy.
+They are still built as a SQL fallback and audit path. The default lexical
+runtime path is the generated Tantivy index under `data/tantivy/retrieval`.
 
 ## Chunking
 
@@ -94,6 +96,15 @@ Build chunks and persisted BM25 stats:
 uv run python -m app.index
 ```
 
+Build the Tantivy lexical BM25 index from `retrieval_chunks`:
+
+```bash
+uv run python -m app.tantivy_index build
+```
+
+The generated Tantivy files are ignored by git. Rebuild this index after
+changing chunk content, tokenization, schema version, or `retrieval_chunks`.
+
 Persist BGE-M3 embeddings in `retrieval_chunks.embedding_bge_m3`:
 
 ```bash
@@ -132,7 +143,7 @@ curl -X POST http://127.0.0.1:8000/v1/retrieve \
 
 The API performs:
 
-1. SQL BM25 over `retrieval_chunk_term_*` tables.
+1. Tantivy BM25 over the on-disk lexical index.
 2. SQL ANN over `retrieval_chunks.embedding_bge_m3` using pgvector cosine HNSW.
 3. Article-level grouping through `retrieval_key`.
 4. Hybrid fusion plus lightweight legal reranking.
@@ -140,11 +151,20 @@ The API performs:
 
 The retriever also detects legal document numbers in questions, such as
 `31/2026/QĐ-UBND` or accentless `31/2026/QD-UBND`, and uses the matching
-`document_law_id` as an automatic filter when the number resolves in
-`retrieval_chunks`. Set `DOCUMENT_NUMBER_FILTER_ENABLED=false` to disable this.
+`document_law_id` as an automatic filter when the number resolves in Tantivy
+or `retrieval_chunks`. Set `DOCUMENT_NUMBER_FILTER_ENABLED=false` to disable
+this.
 
 Useful speed/recall knobs:
 
+- `LEXICAL_BACKEND=tantivy` uses Tantivy. Set `sql` for the old SQL BM25 path,
+  or `auto` to prefer Tantivy when a compatible index is present.
+- `TANTIVY_INDEX_PATH=data/tantivy/retrieval` points to the generated index.
+- `TANTIVY_SEARCH_LIMIT=2000` controls how many raw lexical hits Tantivy returns
+  before grouping by `retrieval_key`.
+- `TANTIVY_HYBRID_ALPHA=0.12` tunes lexical/dense fusion for Tantivy scoring.
+  SQL fallback still uses `HYBRID_ALPHA`.
+- `BM25_TOP=300` controls grouped lexical candidates passed into fusion.
 - `DENSE_SEARCH_MODE=ann` uses pgvector HNSW. Set `exact` for exact pgvector
   scans on small corpora or debugging runs.
 - `HNSW_EF_SEARCH=100` controls HNSW recall/latency.
@@ -152,9 +172,9 @@ Useful speed/recall knobs:
 - `RERANK_CANDIDATES=80` controls fused article candidates passed to the
   lightweight reranker.
 
-Responses include `stage_latency_ms` with `document_lookup`, `tokenize`,
-`bm25`, `dense_embed`, `dense_sql`, `fetch_candidates`, `rerank`, and
-`fetch_results` timings.
+Responses include `settings.lexical_backend_used` plus `stage_latency_ms` with
+`document_lookup`, `tokenize`, `lexical`, `bm25`, `dense_embed`, `dense_sql`,
+`fetch_candidates`, `rerank`, and `fetch_results` timings.
 
 ## Evaluation
 
@@ -200,8 +220,9 @@ uv run python -m unittest discover -s tests -v
 
 ## Main modules
 
-- `app/schema.py`: pgvector chunk/BM25 schema.
-- `app/index.py`: database chunk creation and BM25 rebuild.
+- `app/schema.py`: pgvector chunk schema and SQL BM25 fallback schema.
+- `app/index.py`: database chunk creation and SQL BM25 fallback rebuild.
+- `app/tantivy_index.py`: Tantivy lexical BM25 build/search CLI.
 - `app/embed_database.py`: BGE-M3 embedding writer.
-- `app/retrieval.py`: SQL BM25, pgvector ANN, fusion, and citation output.
+- `app/retrieval.py`: Tantivy or SQL lexical search, pgvector ANN, fusion, and citation output.
 - `app/api.py`: FastAPI service.

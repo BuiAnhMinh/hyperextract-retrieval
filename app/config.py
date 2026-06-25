@@ -70,6 +70,11 @@ class Settings:
     tokenize_remove_stopwords: bool = _bool("TOKENIZE_REMOVE_STOPWORDS", False)
 
     top_k: int = int(os.getenv("TOP_K", "20"))
+    lexical_backend: str = os.getenv("LEXICAL_BACKEND", "tantivy").lower()
+    tantivy_index_path: str = os.getenv("TANTIVY_INDEX_PATH", "data/tantivy/retrieval")
+    tantivy_heap_size: int = int(os.getenv("TANTIVY_HEAP_SIZE", "268435456"))
+    tantivy_search_limit: int = int(os.getenv("TANTIVY_SEARCH_LIMIT", "2000"))
+    tantivy_hybrid_alpha: float = float(os.getenv("TANTIVY_HYBRID_ALPHA", "0.12"))
     bm25_top: int = int(os.getenv("BM25_TOP", "300"))
     dense_top: int = int(os.getenv("DENSE_TOP", "500"))
     dense_search_mode: str = os.getenv("DENSE_SEARCH_MODE", "ann").lower()

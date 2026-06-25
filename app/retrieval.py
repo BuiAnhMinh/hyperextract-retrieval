@@ -13,6 +13,7 @@ from app.config import Settings, get_settings
 from app.database import create_pool
 from app.embeddings import Embedder, create_embedder
 from app.expansion import expand_question
+from app.tantivy_index import TantivyLexicalIndex
 from app.text import normalize_text, strip_accents, tokenize
 
 
@@ -107,10 +108,17 @@ def _json_value(value: Any, default: Any) -> Any:
 
 
 class RetrievalEngine:
-    def __init__(self, settings: Settings, pool: Any, embedder: Embedder | None) -> None:
+    def __init__(
+        self,
+        settings: Settings,
+        pool: Any,
+        embedder: Embedder | None,
+        lexical_index: TantivyLexicalIndex | None,
+    ) -> None:
         self.settings = settings
         self.pool = pool
         self.embedder = embedder
+        self.lexical_index = lexical_index
 
     @classmethod
     async def create(cls, settings: Settings | None = None) -> "RetrievalEngine":
@@ -119,7 +127,10 @@ class RetrievalEngine:
         embedder = None
         if settings.embedding_backend != "none":
             embedder = await asyncio.to_thread(create_embedder, settings)
-        return cls(settings, pool, embedder)
+        lexical_index = None
+        if settings.lexical_backend in {"tantivy", "auto"}:
+            lexical_index = await asyncio.to_thread(TantivyLexicalIndex.open, settings)
+        return cls(settings, pool, embedder, lexical_index)
 
     async def close(self) -> None:
         await self.pool.close()
@@ -135,7 +146,7 @@ class RetrievalEngine:
                     (SELECT max(indexed_at) FROM retrieval_chunks) AS latest_indexed_at
             """)
         payload = dict(row)
-        return {
+        payload = {
             "status": "ok",
             "mode": "hybrid" if payload["embedded_count"] else "lexical",
             "chunk_count": int(payload["chunk_count"]),
@@ -143,7 +154,12 @@ class RetrievalEngine:
             "bm25_chunk_count": int(payload["bm25_chunk_count"]),
             "vocabulary_size": int(payload["vocabulary_size"]),
             "latest_indexed_at": payload["latest_indexed_at"].isoformat() if payload["latest_indexed_at"] else None,
+            "lexical_backend": self.settings.lexical_backend,
+            "tantivy_enabled": self.lexical_index is not None,
         }
+        if self.lexical_index is not None:
+            payload["tantivy"] = self.lexical_index.health()
+        return payload
 
     async def _bm25_query(
         self,
@@ -216,9 +232,47 @@ class RetrievalEngine:
             rows = await connection.fetch(sql, *params)
         return [(row["retrieval_key"], float(row["score"]), int(row["chunk_id"])) for row in rows]
 
+    async def _lexical_query(
+        self,
+        query_tokens: Sequence[str],
+        *,
+        query_fast_terms: Sequence[str],
+        document_numbers: Sequence[str],
+        top_k: int,
+        max_terms: int,
+        law_ids: Sequence[str],
+        levels: Sequence[str],
+    ) -> tuple[list[tuple[str, float, int]], str]:
+        if self.lexical_index is not None:
+            rows = await asyncio.to_thread(
+                self.lexical_index.search,
+                query_tokens=list(dict.fromkeys([*query_tokens, *query_fast_terms])),
+                document_numbers=list(document_numbers),
+                law_ids=list(law_ids),
+                levels=list(levels),
+                top_k=top_k,
+            )
+            return rows, "tantivy"
+        rows = await self._bm25_query(
+            query_tokens,
+            top_k=top_k,
+            max_terms=max_terms,
+            law_ids=law_ids,
+            levels=levels,
+        )
+        backend = "sql" if self.settings.lexical_backend == "sql" else "sql_fallback"
+        return rows, backend
+
     async def _document_law_ids_for_numbers(self, document_numbers: Sequence[str]) -> list[str]:
         if not document_numbers:
             return []
+        if self.lexical_index is not None:
+            ids = await asyncio.to_thread(
+                self.lexical_index.law_ids_for_document_numbers,
+                list(document_numbers),
+            )
+            if ids:
+                return ids
         exact_sql = """
         SELECT DISTINCT document_law_id, document_number
         FROM retrieval_chunks
@@ -387,16 +441,18 @@ class RetrievalEngine:
         query_fast_terms = _fast_term_set(question)
         stage_latency["tokenize"] = (time.perf_counter() - tokenize_started) * 1000
 
-        async def run_bm25() -> tuple[list[tuple[str, float, int]], float]:
-            bm25_started = time.perf_counter()
-            rows = await self._bm25_query(
+        async def run_lexical() -> tuple[list[tuple[str, float, int]], str, float]:
+            lexical_started = time.perf_counter()
+            rows, backend = await self._lexical_query(
                 query_tokens,
+                query_fast_terms=sorted(query_fast_terms),
+                document_numbers=detected_document_numbers,
                 top_k=self.settings.bm25_top,
                 max_terms=32,
                 law_ids=effective_law_ids,
                 levels=levels,
             )
-            return rows, (time.perf_counter() - bm25_started) * 1000
+            return rows, backend, (time.perf_counter() - lexical_started) * 1000
 
         async def run_dense() -> tuple[list[tuple[str, float, int]], dict[str, float]]:
             return await self._dense_query(
@@ -407,9 +463,17 @@ class RetrievalEngine:
                 levels=levels,
             )
 
-        (bm25_rows, bm25_ms), (dense_rows, dense_timings) = await asyncio.gather(run_bm25(), run_dense())
-        stage_latency["bm25"] = bm25_ms
+        (bm25_rows, lexical_backend_used, lexical_ms), (dense_rows, dense_timings) = await asyncio.gather(
+            run_lexical(),
+            run_dense(),
+        )
+        stage_latency["lexical"] = lexical_ms
+        stage_latency["bm25"] = lexical_ms
         stage_latency.update(dense_timings)
+        hybrid_alpha = (
+            self.settings.tantivy_hybrid_alpha
+            if lexical_backend_used == "tantivy" else self.settings.hybrid_alpha
+        )
 
         bm25_scores = {key: score for key, score, _ in bm25_rows}
         dense_scores = {key: score for key, score, _ in dense_rows}
@@ -418,7 +482,7 @@ class RetrievalEngine:
         fused = fuse_scores(
             bm25_scores,
             dense_scores,
-            alpha=self.settings.hybrid_alpha,
+            alpha=hybrid_alpha,
             both_seen_bonus=self.settings.both_seen_bonus,
         )[: self.settings.rerank_candidates]
 
@@ -471,7 +535,7 @@ class RetrievalEngine:
                 and normalize_document_number(row["document_number"]) in detected_document_number_keys
             ))
             score = (
-                hybrid_score + 0.12 * title_overlap + 0.12 * article_title_hit
+                hybrid_score + 0.12 * title_overlap + 0.06 * article_title_hit
                 + 0.05 * article_match + 0.01 * phrase_hit
                 + 0.35 * document_match + 0.20 * document_number_match
             )
@@ -556,7 +620,12 @@ class RetrievalEngine:
             "expanded_terms": expansion_terms,
             "top_k": top_k,
             "settings": {
-                "alpha": self.settings.hybrid_alpha,
+                "alpha": hybrid_alpha,
+                "hybrid_alpha": self.settings.hybrid_alpha,
+                "tantivy_hybrid_alpha": self.settings.tantivy_hybrid_alpha,
+                "lexical_backend": self.settings.lexical_backend,
+                "lexical_backend_used": lexical_backend_used,
+                "tantivy_index_path": self.settings.tantivy_index_path,
                 "bm25_top": self.settings.bm25_top,
                 "dense_top": self.settings.dense_top,
                 "dense_search_mode": self.settings.dense_search_mode,
@@ -569,6 +638,7 @@ class RetrievalEngine:
             "detected_document_numbers": detected_document_numbers,
             "detected_document_law_ids": detected_document_law_ids,
             "effective_law_ids": list(effective_law_ids),
+            "lexical_candidates": len(bm25_scores),
             "bm25_candidates": len(bm25_scores),
             "dense_candidates": len(dense_scores),
             "latency_ms": round((time.perf_counter() - started) * 1000, 2),
