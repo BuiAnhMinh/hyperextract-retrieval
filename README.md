@@ -130,11 +130,11 @@ uv run python -m app.cli \
 API:
 
 ```bash
-uv run uvicorn app.api:app --host 0.0.0.0 --port 8000
+uv run uvicorn app.api:app --host 0.0.0.0 --port 7000
 ```
 
 ```bash
-curl -X POST http://127.0.0.1:8000/v1/retrieve \
+curl -X POST http://127.0.0.1:7000/v1/retrieve \
   -H 'Content-Type: application/json' \
   -d '{"question":"Điều kiện kết hôn là gì?","top_k":10}'
 ```

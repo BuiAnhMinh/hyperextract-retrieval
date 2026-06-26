@@ -5,4 +5,4 @@ services:
     build: .
     env_file: [.env]
     ports:
-      - "18080:8000"
+      - "7000:7000"
